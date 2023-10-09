@@ -17,7 +17,7 @@ The nanobots will be deployed by means of drones, their function is to dissipate
 In order to release this nanobots we simulated a release mechanism, to do this we used an Arduino UNO and a servo motor.
 The moment it receives a specified message through UART, it releases the servo.
 
-## Artificial intelligence for fire detection
+## Artificial intelligence
 
 We propose the integration of artificial intelligence that works together with the deployed nanobots, in order to determine with greater precision the cause of the fire, as well as where it originated from. This is with the objective of providing the authorities and brigade members with more information regarding the cause of these fires and thus help prevent them.
 
