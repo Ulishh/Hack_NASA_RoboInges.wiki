@@ -1,4 +1,4 @@
-## rDAR for communities
+## RADAR for communities
 
 We would take advantage of the benefits and scope of frequency technologies to determine if there is a fire in a certain area.
 
