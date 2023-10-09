@@ -19,7 +19,7 @@ The moment it receives a specified message through UART, it releases the servo.
 
 ## Artificial intelligence for fire detection
 
-Use of AI to detect fires with the help of satellite images, reducing costs per satellite, potentially allowing the deployment of swarms for more frequent updating of information. As well as reducing costs.
+We propose the integration of artificial intelligence that works together with the deployed nanobots, in order to determine with greater precision the cause of the fire, as well as where it originated from. This is with the objective of providing the authorities and brigade members with more information regarding the cause of these fires and thus help prevent them.
 
 ## Communication with communities
 
