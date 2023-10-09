@@ -21,7 +21,7 @@ The moment it receives a specified message through UART, it releases the servo.
 
 Use of AI to detect fires with the help of satellite images, reducing costs per satellite, potentially allowing the deployment of swarms for more frequent updating of information. As well as reducing costs.
 
-## Comunicación con las comunidades
+## Communication with communities
 
 We will use drones with megaphones to hover over the communities near the fire to quickly warn that there is an active fire near the community.
 We also propose the installation of lights in the main water intakes of the communities, to be able to inform if the water is contaminated or not, depending on the chemical analysis of the water bodies. Likewise, considering that citizens could still fetch water with buckets, motion sensors and solar-powered megaphones will be used to inform on the status of the water. In addition, for users with internet access, a telegram channel would be created, in which a bot would inform if fires were detected by satellites.
